@@ -1,0 +1,9 @@
+seaborn
+scipy
+matplotlib
+pandas
+numpy
+scikit-learn
+openpyxl
+linearmodels
+unidecode
